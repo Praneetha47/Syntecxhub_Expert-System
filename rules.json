@@ -1,0 +1,8 @@
+[
+  {"if": ["fever", "cough"], "then": "flu"},
+  {"if": ["flu", "body_pain"], "then": "severe_flu"},
+  {"if": ["severe_flu"], "then": "doctor_needed"},
+  {"if": ["headache", "nausea"], "then": "migraine"},
+  {"if": ["fatigue", "weight_loss"], "then": "diabetes_risk"},
+  {"if": ["chest_pain", "shortness_of_breath"], "then": "heart_issue"}
+]
